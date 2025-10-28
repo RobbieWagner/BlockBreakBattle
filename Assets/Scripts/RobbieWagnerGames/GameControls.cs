@@ -380,14 +380,14 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
             ]
         },
         {
-            ""name"": ""COMBAT"",
+            ""name"": ""BLOCK_BREAK"",
             ""id"": ""b69c7257-74d1-440a-8565-70f32c292b9c"",
             ""actions"": [
                 {
                     ""name"": ""Select"",
                     ""type"": ""Button"",
                     ""id"": ""f6f152a8-6fd6-488f-a68d-b16b2628789e"",
-                    ""expectedControlType"": ""Button"",
+                    ""expectedControlType"": """",
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
@@ -414,7 +414,7 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
                     ""name"": ""CombatDetails"",
                     ""type"": ""Button"",
                     ""id"": ""cff6ca0f-4511-43b1-a54c-82e8ca6fc296"",
-                    ""expectedControlType"": ""Button"",
+                    ""expectedControlType"": """",
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
@@ -442,7 +442,7 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
                     ""isPartOfComposite"": false
                 },
                 {
-                    ""name"": ""negative"",
+                    ""name"": ""Positive"",
                     ""id"": ""30e3c541-714b-4aa3-be28-89b058315f7e"",
                     ""path"": ""<Keyboard>/w"",
                     ""interactions"": """",
@@ -453,7 +453,7 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
                     ""isPartOfComposite"": true
                 },
                 {
-                    ""name"": ""positive"",
+                    ""name"": ""Negative"",
                     ""id"": ""9660c702-9aa8-445d-8947-eea2790d57b8"",
                     ""path"": ""<Keyboard>/s"",
                     ""interactions"": """",
@@ -475,7 +475,7 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
                     ""isPartOfComposite"": false
                 },
                 {
-                    ""name"": ""negative"",
+                    ""name"": ""Positive"",
                     ""id"": ""10d0297c-6ee8-4b5c-8214-4ca0dfa54850"",
                     ""path"": ""<Gamepad>/dpad/up"",
                     ""interactions"": """",
@@ -486,7 +486,7 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
                     ""isPartOfComposite"": true
                 },
                 {
-                    ""name"": ""positive"",
+                    ""name"": ""Negative"",
                     ""id"": ""7a4d9f61-b1cc-40fc-87e9-2a1f0bc47c2b"",
                     ""path"": ""<Gamepad>/dpad/down"",
                     ""interactions"": """",
@@ -508,7 +508,7 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
                     ""isPartOfComposite"": false
                 },
                 {
-                    ""name"": ""negative"",
+                    ""name"": ""Positive"",
                     ""id"": ""b9e73d10-bcf6-4585-ba54-4515302c2936"",
                     ""path"": ""<Gamepad>/leftStick/up"",
                     ""interactions"": """",
@@ -519,7 +519,7 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
                     ""isPartOfComposite"": true
                 },
                 {
-                    ""name"": ""positive"",
+                    ""name"": ""Negative"",
                     ""id"": ""132e9d41-cbb5-451e-9fc8-a8acc1c60400"",
                     ""path"": ""<Gamepad>/leftStick/down"",
                     ""interactions"": """",
@@ -541,7 +541,7 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
                     ""isPartOfComposite"": false
                 },
                 {
-                    ""name"": ""negative"",
+                    ""name"": ""Positive"",
                     ""id"": ""81e40415-bdbf-4309-98dd-144b1c8b7975"",
                     ""path"": ""<Keyboard>/upArrow"",
                     ""interactions"": """",
@@ -552,7 +552,7 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
                     ""isPartOfComposite"": true
                 },
                 {
-                    ""name"": ""positive"",
+                    ""name"": ""Negative"",
                     ""id"": ""3a24cdaf-6881-421b-9bb1-109bd80cb278"",
                     ""path"": ""<Keyboard>/downArrow"",
                     ""interactions"": """",
@@ -1487,13 +1487,13 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
         m_EXPLORATION_ExplorationMenu = m_EXPLORATION.FindAction("ExplorationMenu", throwIfNotFound: true);
         m_EXPLORATION_EscapeMenu = m_EXPLORATION.FindAction("EscapeMenu", throwIfNotFound: true);
         m_EXPLORATION_CancelCharacterSelection = m_EXPLORATION.FindAction("CancelCharacterSelection", throwIfNotFound: true);
-        // COMBAT
-        m_COMBAT = asset.FindActionMap("COMBAT", throwIfNotFound: true);
-        m_COMBAT_Select = m_COMBAT.FindAction("Select", throwIfNotFound: true);
-        m_COMBAT_Cancel = m_COMBAT.FindAction("Cancel", throwIfNotFound: true);
-        m_COMBAT_Navigate = m_COMBAT.FindAction("Navigate", throwIfNotFound: true);
-        m_COMBAT_CombatDetails = m_COMBAT.FindAction("CombatDetails", throwIfNotFound: true);
-        m_COMBAT_RightClick = m_COMBAT.FindAction("RightClick", throwIfNotFound: true);
+        // BLOCK_BREAK
+        m_BLOCK_BREAK = asset.FindActionMap("BLOCK_BREAK", throwIfNotFound: true);
+        m_BLOCK_BREAK_Select = m_BLOCK_BREAK.FindAction("Select", throwIfNotFound: true);
+        m_BLOCK_BREAK_Cancel = m_BLOCK_BREAK.FindAction("Cancel", throwIfNotFound: true);
+        m_BLOCK_BREAK_Navigate = m_BLOCK_BREAK.FindAction("Navigate", throwIfNotFound: true);
+        m_BLOCK_BREAK_CombatDetails = m_BLOCK_BREAK.FindAction("CombatDetails", throwIfNotFound: true);
+        m_BLOCK_BREAK_RightClick = m_BLOCK_BREAK.FindAction("RightClick", throwIfNotFound: true);
         // DIALOGUE
         m_DIALOGUE = asset.FindActionMap("DIALOGUE", throwIfNotFound: true);
         m_DIALOGUE_Navigate = m_DIALOGUE.FindAction("Navigate", throwIfNotFound: true);
@@ -1524,7 +1524,7 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
     ~@GameControls()
     {
         UnityEngine.Debug.Assert(!m_EXPLORATION.enabled, "This will cause a leak and performance issues, GameControls.EXPLORATION.Disable() has not been called.");
-        UnityEngine.Debug.Assert(!m_COMBAT.enabled, "This will cause a leak and performance issues, GameControls.COMBAT.Disable() has not been called.");
+        UnityEngine.Debug.Assert(!m_BLOCK_BREAK.enabled, "This will cause a leak and performance issues, GameControls.BLOCK_BREAK.Disable() has not been called.");
         UnityEngine.Debug.Assert(!m_DIALOGUE.enabled, "This will cause a leak and performance issues, GameControls.DIALOGUE.Disable() has not been called.");
         UnityEngine.Debug.Assert(!m_UI.enabled, "This will cause a leak and performance issues, GameControls.UI.Disable() has not been called.");
         UnityEngine.Debug.Assert(!m_PAUSE.enabled, "This will cause a leak and performance issues, GameControls.PAUSE.Disable() has not been called.");
@@ -1763,49 +1763,49 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
     /// </summary>
     public EXPLORATIONActions @EXPLORATION => new EXPLORATIONActions(this);
 
-    // COMBAT
-    private readonly InputActionMap m_COMBAT;
-    private List<ICOMBATActions> m_COMBATActionsCallbackInterfaces = new List<ICOMBATActions>();
-    private readonly InputAction m_COMBAT_Select;
-    private readonly InputAction m_COMBAT_Cancel;
-    private readonly InputAction m_COMBAT_Navigate;
-    private readonly InputAction m_COMBAT_CombatDetails;
-    private readonly InputAction m_COMBAT_RightClick;
+    // BLOCK_BREAK
+    private readonly InputActionMap m_BLOCK_BREAK;
+    private List<IBLOCK_BREAKActions> m_BLOCK_BREAKActionsCallbackInterfaces = new List<IBLOCK_BREAKActions>();
+    private readonly InputAction m_BLOCK_BREAK_Select;
+    private readonly InputAction m_BLOCK_BREAK_Cancel;
+    private readonly InputAction m_BLOCK_BREAK_Navigate;
+    private readonly InputAction m_BLOCK_BREAK_CombatDetails;
+    private readonly InputAction m_BLOCK_BREAK_RightClick;
     /// <summary>
-    /// Provides access to input actions defined in input action map "COMBAT".
+    /// Provides access to input actions defined in input action map "BLOCK_BREAK".
     /// </summary>
-    public struct COMBATActions
+    public struct BLOCK_BREAKActions
     {
         private @GameControls m_Wrapper;
 
         /// <summary>
         /// Construct a new instance of the input action map wrapper class.
         /// </summary>
-        public COMBATActions(@GameControls wrapper) { m_Wrapper = wrapper; }
+        public BLOCK_BREAKActions(@GameControls wrapper) { m_Wrapper = wrapper; }
         /// <summary>
-        /// Provides access to the underlying input action "COMBAT/Select".
+        /// Provides access to the underlying input action "BLOCK_BREAK/Select".
         /// </summary>
-        public InputAction @Select => m_Wrapper.m_COMBAT_Select;
+        public InputAction @Select => m_Wrapper.m_BLOCK_BREAK_Select;
         /// <summary>
-        /// Provides access to the underlying input action "COMBAT/Cancel".
+        /// Provides access to the underlying input action "BLOCK_BREAK/Cancel".
         /// </summary>
-        public InputAction @Cancel => m_Wrapper.m_COMBAT_Cancel;
+        public InputAction @Cancel => m_Wrapper.m_BLOCK_BREAK_Cancel;
         /// <summary>
-        /// Provides access to the underlying input action "COMBAT/Navigate".
+        /// Provides access to the underlying input action "BLOCK_BREAK/Navigate".
         /// </summary>
-        public InputAction @Navigate => m_Wrapper.m_COMBAT_Navigate;
+        public InputAction @Navigate => m_Wrapper.m_BLOCK_BREAK_Navigate;
         /// <summary>
-        /// Provides access to the underlying input action "COMBAT/CombatDetails".
+        /// Provides access to the underlying input action "BLOCK_BREAK/CombatDetails".
         /// </summary>
-        public InputAction @CombatDetails => m_Wrapper.m_COMBAT_CombatDetails;
+        public InputAction @CombatDetails => m_Wrapper.m_BLOCK_BREAK_CombatDetails;
         /// <summary>
-        /// Provides access to the underlying input action "COMBAT/RightClick".
+        /// Provides access to the underlying input action "BLOCK_BREAK/RightClick".
         /// </summary>
-        public InputAction @RightClick => m_Wrapper.m_COMBAT_RightClick;
+        public InputAction @RightClick => m_Wrapper.m_BLOCK_BREAK_RightClick;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
-        public InputActionMap Get() { return m_Wrapper.m_COMBAT; }
+        public InputActionMap Get() { return m_Wrapper.m_BLOCK_BREAK; }
         /// <inheritdoc cref="UnityEngine.InputSystem.InputActionMap.Enable()" />
         public void Enable() { Get().Enable(); }
         /// <inheritdoc cref="UnityEngine.InputSystem.InputActionMap.Disable()" />
@@ -1813,9 +1813,9 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
         /// <inheritdoc cref="UnityEngine.InputSystem.InputActionMap.enabled" />
         public bool enabled => Get().enabled;
         /// <summary>
-        /// Implicitly converts an <see ref="COMBATActions" /> to an <see ref="InputActionMap" /> instance.
+        /// Implicitly converts an <see ref="BLOCK_BREAKActions" /> to an <see ref="InputActionMap" /> instance.
         /// </summary>
-        public static implicit operator InputActionMap(COMBATActions set) { return set.Get(); }
+        public static implicit operator InputActionMap(BLOCK_BREAKActions set) { return set.Get(); }
         /// <summary>
         /// Adds <see cref="InputAction.started"/>, <see cref="InputAction.performed"/> and <see cref="InputAction.canceled"/> callbacks provided via <param cref="instance" /> on all input actions contained in this map.
         /// </summary>
@@ -1823,11 +1823,11 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
         /// <remarks>
         /// If <paramref name="instance" /> is <c>null</c> or <paramref name="instance"/> have already been added this method does nothing.
         /// </remarks>
-        /// <seealso cref="COMBATActions" />
-        public void AddCallbacks(ICOMBATActions instance)
+        /// <seealso cref="BLOCK_BREAKActions" />
+        public void AddCallbacks(IBLOCK_BREAKActions instance)
         {
-            if (instance == null || m_Wrapper.m_COMBATActionsCallbackInterfaces.Contains(instance)) return;
-            m_Wrapper.m_COMBATActionsCallbackInterfaces.Add(instance);
+            if (instance == null || m_Wrapper.m_BLOCK_BREAKActionsCallbackInterfaces.Contains(instance)) return;
+            m_Wrapper.m_BLOCK_BREAKActionsCallbackInterfaces.Add(instance);
             @Select.started += instance.OnSelect;
             @Select.performed += instance.OnSelect;
             @Select.canceled += instance.OnSelect;
@@ -1851,8 +1851,8 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
         /// <remarks>
         /// Calling this method when <paramref name="instance" /> have not previously been registered has no side-effects.
         /// </remarks>
-        /// <seealso cref="COMBATActions" />
-        private void UnregisterCallbacks(ICOMBATActions instance)
+        /// <seealso cref="BLOCK_BREAKActions" />
+        private void UnregisterCallbacks(IBLOCK_BREAKActions instance)
         {
             @Select.started -= instance.OnSelect;
             @Select.performed -= instance.OnSelect;
@@ -1872,12 +1872,12 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
         }
 
         /// <summary>
-        /// Unregisters <param cref="instance" /> and unregisters all input action callbacks via <see cref="COMBATActions.UnregisterCallbacks(ICOMBATActions)" />.
+        /// Unregisters <param cref="instance" /> and unregisters all input action callbacks via <see cref="BLOCK_BREAKActions.UnregisterCallbacks(IBLOCK_BREAKActions)" />.
         /// </summary>
-        /// <seealso cref="COMBATActions.UnregisterCallbacks(ICOMBATActions)" />
-        public void RemoveCallbacks(ICOMBATActions instance)
+        /// <seealso cref="BLOCK_BREAKActions.UnregisterCallbacks(IBLOCK_BREAKActions)" />
+        public void RemoveCallbacks(IBLOCK_BREAKActions instance)
         {
-            if (m_Wrapper.m_COMBATActionsCallbackInterfaces.Remove(instance))
+            if (m_Wrapper.m_BLOCK_BREAKActionsCallbackInterfaces.Remove(instance))
                 UnregisterCallbacks(instance);
         }
 
@@ -1887,21 +1887,21 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
         /// <remarks>
         /// If <paramref name="instance" /> is <c>null</c>, calling this method will only unregister all existing callbacks but not register any new callbacks.
         /// </remarks>
-        /// <seealso cref="COMBATActions.AddCallbacks(ICOMBATActions)" />
-        /// <seealso cref="COMBATActions.RemoveCallbacks(ICOMBATActions)" />
-        /// <seealso cref="COMBATActions.UnregisterCallbacks(ICOMBATActions)" />
-        public void SetCallbacks(ICOMBATActions instance)
+        /// <seealso cref="BLOCK_BREAKActions.AddCallbacks(IBLOCK_BREAKActions)" />
+        /// <seealso cref="BLOCK_BREAKActions.RemoveCallbacks(IBLOCK_BREAKActions)" />
+        /// <seealso cref="BLOCK_BREAKActions.UnregisterCallbacks(IBLOCK_BREAKActions)" />
+        public void SetCallbacks(IBLOCK_BREAKActions instance)
         {
-            foreach (var item in m_Wrapper.m_COMBATActionsCallbackInterfaces)
+            foreach (var item in m_Wrapper.m_BLOCK_BREAKActionsCallbackInterfaces)
                 UnregisterCallbacks(item);
-            m_Wrapper.m_COMBATActionsCallbackInterfaces.Clear();
+            m_Wrapper.m_BLOCK_BREAKActionsCallbackInterfaces.Clear();
             AddCallbacks(instance);
         }
     }
     /// <summary>
-    /// Provides a new <see cref="COMBATActions" /> instance referencing this action map.
+    /// Provides a new <see cref="BLOCK_BREAKActions" /> instance referencing this action map.
     /// </summary>
-    public COMBATActions @COMBAT => new COMBATActions(this);
+    public BLOCK_BREAKActions @BLOCK_BREAK => new BLOCK_BREAKActions(this);
 
     // DIALOGUE
     private readonly InputActionMap m_DIALOGUE;
@@ -2487,11 +2487,11 @@ public partial class @GameControls: IInputActionCollection2, IDisposable
         void OnCancelCharacterSelection(InputAction.CallbackContext context);
     }
     /// <summary>
-    /// Interface to implement callback methods for all input action callbacks associated with input actions defined by "COMBAT" which allows adding and removing callbacks.
+    /// Interface to implement callback methods for all input action callbacks associated with input actions defined by "BLOCK_BREAK" which allows adding and removing callbacks.
     /// </summary>
-    /// <seealso cref="COMBATActions.AddCallbacks(ICOMBATActions)" />
-    /// <seealso cref="COMBATActions.RemoveCallbacks(ICOMBATActions)" />
-    public interface ICOMBATActions
+    /// <seealso cref="BLOCK_BREAKActions.AddCallbacks(IBLOCK_BREAKActions)" />
+    /// <seealso cref="BLOCK_BREAKActions.RemoveCallbacks(IBLOCK_BREAKActions)" />
+    public interface IBLOCK_BREAKActions
     {
         /// <summary>
         /// Method invoked when associated input action "Select" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.

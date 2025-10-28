@@ -13,7 +13,7 @@ namespace RobbieWagnerGames.Managers
     public enum ActionMapName
     {
         EXPLORATION,
-        FISHING,
+        BLOCK_BREAK,
         DIALOGUE,
         UI,
         PAUSE

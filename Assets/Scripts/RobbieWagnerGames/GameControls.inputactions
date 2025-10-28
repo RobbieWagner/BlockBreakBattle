@@ -294,14 +294,14 @@
             ]
         },
         {
-            "name": "COMBAT",
+            "name": "BLOCK_BREAK",
             "id": "b69c7257-74d1-440a-8565-70f32c292b9c",
             "actions": [
                 {
                     "name": "Select",
                     "type": "Button",
                     "id": "f6f152a8-6fd6-488f-a68d-b16b2628789e",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -328,7 +328,7 @@
                     "name": "CombatDetails",
                     "type": "Button",
                     "id": "cff6ca0f-4511-43b1-a54c-82e8ca6fc296",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -356,7 +356,7 @@
                     "isPartOfComposite": false
                 },
                 {
-                    "name": "negative",
+                    "name": "Positive",
                     "id": "30e3c541-714b-4aa3-be28-89b058315f7e",
                     "path": "<Keyboard>/w",
                     "interactions": "",
@@ -367,7 +367,7 @@
                     "isPartOfComposite": true
                 },
                 {
-                    "name": "positive",
+                    "name": "Negative",
                     "id": "9660c702-9aa8-445d-8947-eea2790d57b8",
                     "path": "<Keyboard>/s",
                     "interactions": "",
@@ -389,7 +389,7 @@
                     "isPartOfComposite": false
                 },
                 {
-                    "name": "negative",
+                    "name": "Positive",
                     "id": "10d0297c-6ee8-4b5c-8214-4ca0dfa54850",
                     "path": "<Gamepad>/dpad/up",
                     "interactions": "",
@@ -400,7 +400,7 @@
                     "isPartOfComposite": true
                 },
                 {
-                    "name": "positive",
+                    "name": "Negative",
                     "id": "7a4d9f61-b1cc-40fc-87e9-2a1f0bc47c2b",
                     "path": "<Gamepad>/dpad/down",
                     "interactions": "",
@@ -422,7 +422,7 @@
                     "isPartOfComposite": false
                 },
                 {
-                    "name": "negative",
+                    "name": "Positive",
                     "id": "b9e73d10-bcf6-4585-ba54-4515302c2936",
                     "path": "<Gamepad>/leftStick/up",
                     "interactions": "",
@@ -433,7 +433,7 @@
                     "isPartOfComposite": true
                 },
                 {
-                    "name": "positive",
+                    "name": "Negative",
                     "id": "132e9d41-cbb5-451e-9fc8-a8acc1c60400",
                     "path": "<Gamepad>/leftStick/down",
                     "interactions": "",
@@ -455,7 +455,7 @@
                     "isPartOfComposite": false
                 },
                 {
-                    "name": "negative",
+                    "name": "Positive",
                     "id": "81e40415-bdbf-4309-98dd-144b1c8b7975",
                     "path": "<Keyboard>/upArrow",
                     "interactions": "",
@@ -466,7 +466,7 @@
                     "isPartOfComposite": true
                 },
                 {
-                    "name": "positive",
+                    "name": "Negative",
                     "id": "3a24cdaf-6881-421b-9bb1-109bd80cb278",
                     "path": "<Keyboard>/downArrow",
                     "interactions": "",
